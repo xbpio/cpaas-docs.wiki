@@ -175,3 +175,31 @@ curl -X PUT https://api.xbp.io/v1/calls/c27853a7-0d34-447e-8c26-e4e046d9be1e \
      -d destination="1005"
      -u API_KEY:
 ```
+
+### List Conference Calls
+
+**Endpoint:** `GET /conferences/`
+
+**Example Request:**
+
+```sh
+curl -X GET https://api.xbp.io/v1/conferences \
+     -u API_KEY:
+```
+
+### End Conference Call
+
+**Endpoint:** `DELETE /conferences/{name}`
+
+**Request Parameters:**
+
+| Name | Type | Description |
+|------|------|-------------|
+| `name` | `string` | Alpha numeric string (no spaces) |
+
+**Example Request:**
+
+```sh
+curl -X DELETE https://api.xbp.io/v1/conferences/conference_001 \
+     -u API_KEY:
+```
