@@ -17,7 +17,7 @@ Parameters can be sent either as `JSON` with Content-Type of `application/json` 
 **Form Data Example:**
 
 ```sh
-curl -X POST https://api.xbp.io/calls       \
+curl -X POST https://api.xbp.io/v1/calls       \
      -u API_KEY:                            \
      -d from=110                            \
      -d to=360                              \
@@ -28,7 +28,7 @@ curl -X POST https://api.xbp.io/calls       \
 **JSON Example:**
 
 ```sh
-curl -X POST https://api.xbp.io/calls \
+curl -X POST https://api.xbp.io/v1/calls \
      -H "Content-type: application/json"    \
      -u API_KEY:                            \
      -d '
@@ -130,7 +130,7 @@ curl -X GET --header 'Accept: application/json' --header 'Authorization: Bearer 
 **Example Request:**
 
 ```sh
-curl -X POST https://api.xbp.io/calls \
+curl -X POST https://api.xbp.io/v1/calls \
      -u API_KEY:                            \
      -d from=110                            \
      -d to=18885551234                      \
