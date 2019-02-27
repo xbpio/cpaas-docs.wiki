@@ -116,7 +116,7 @@ curl -X GET --header 'Accept: application/json' --header 'Authorization: Bearer 
 
 ### Make Outbound Calls
 
-**Endpoint:** `POST /calls`
+**Endpoint:** `POST /v1/calls`
 
 **Request Parameters:**
 
@@ -149,7 +149,7 @@ curl -X POST https://api.xbp.io/v1/calls \
 
 ### Hangup Call
 
-**Endpoint:** `DELETE /calls/{call_uuid}`
+**Endpoint:** `DELETE /v1/calls/{call_uuid}`
 
 **Example Request:**
 
@@ -160,7 +160,7 @@ curl -X DELETE https://api.xbp.io/v1/calls/c27853a7-0d34-447e-8c26-e4e046d9be1e 
 
 ### Transfer Call
 
-**Endpoint:** `PUT /calls/{call_uuid}`
+**Endpoint:** `PUT /v1/calls/{call_uuid}`
 
 **Request Parameters:**
 
@@ -178,7 +178,7 @@ curl -X PUT https://api.xbp.io/v1/calls/c27853a7-0d34-447e-8c26-e4e046d9be1e \
 
 ### List Conference Calls
 
-**Endpoint:** `GET /conferences/`
+**Endpoint:** `GET /v1/conferences/`
 
 **Example Request:**
 
@@ -189,7 +189,7 @@ curl -X GET https://api.xbp.io/v1/conferences \
 
 ### End Conference Call
 
-**Endpoint:** `DELETE /conferences/{name}`
+**Endpoint:** `DELETE /v1/conferences/{name}`
 
 **Request Parameters:**
 
@@ -222,4 +222,19 @@ curl -X DELETE https://api.xbp.io/v1/conferences/conference_001 \
 curl -X GET https://api.xbp.io/v1/people/calls/active_calls/abb240ea-8051-422a-b99c-270a9c818de9 \
      --header 'Accept: application/json' \
      --header 'Authorization: Bearer <jwt_token>'
+```
+
+### List Call History
+
+**Endpoint:** `GET /v1/calls`
+
+**Request Parameters:**
+
+*none*
+
+**Example Request:**
+
+```sh
+curl -X GET https://api.xbp.io/v1/calls \
+     -u API_KEY:
 ```
