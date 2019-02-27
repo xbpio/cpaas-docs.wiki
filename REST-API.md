@@ -109,7 +109,7 @@ You only need to provide `API_KEY` as username, password can be blank. Please no
 **JWT Bearer Authentication:**
 
 ```
-curl -X GET --header 'Accept: application/json' --header 'Authorization: Bearer <JWT Token>' https://api.xbp.io/v1/people/1/webrtc
+curl -X GET --header 'Accept: application/json' --header 'Authorization: Bearer <jwt_token>' https://api.xbp.io/v1/people/1/webrtc
 ```
 
 ## VoIP Call APIs
@@ -202,4 +202,24 @@ curl -X GET https://api.xbp.io/v1/conferences \
 ```sh
 curl -X DELETE https://api.xbp.io/v1/conferences/conference_001 \
      -u API_KEY:
+```
+
+### List Active Call(s)
+
+**Endpoint:** `GET /v1/people/calls/active_calls/{call_uuid}`
+
+*Note:* This endpoint requires the use of a personal JWT Token
+
+**Request Parameters:**
+
+| Name | Type | Description |
+|------|------|-------------|
+| `call_uuid` | `string` | Optional |
+
+**Example Request:**
+
+```sh
+curl -X GET https://api.xbp.io/v1/people/calls/active_calls/abb240ea-8051-422a-b99c-270a9c818de9 \
+     --header 'Accept: application/json' \
+     --header 'Authorization: Bearer <jwt_token>'
 ```
